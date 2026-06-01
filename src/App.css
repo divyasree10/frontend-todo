@@ -1,0 +1,62 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(to right, #f7ffd7, #d0e987);
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+.box {
+  width: 420px;
+  background-color: white;
+  margin: auto;
+  margin-top: 50px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0px 5px 15px rgb(235, 161, 220);
+}
+h2 {
+  color: rgb(227, 13, 177);
+}
+input,
+select,
+textarea {
+  width: 90%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+  border: 1px solid rgb(229, 151, 198);
+  font-family: Arial;
+}
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.addbtn {
+  background-color: rgb(249, 114, 240);
+  color: white;
+}
+.deletebtn {
+  background-color: red;
+  color: white;
+}
+.task {
+  background-color: #e6e670;
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.count {
+  margin-top: 15px;
+  font-weight: bold;
+  color: rgb(215, 127, 237);
+}
+
+.desc-text {
+  color: #ecd8d8;
+  font-size: 14px;
+}
